@@ -1,0 +1,17 @@
+App will have 2 functions. Calculator mode, and Practice Mode.
+
+In calculator mode you can Enter any amount for Bet. Result will be shown depending on what is selected.
+If it is 32 (default) it will show result (bet x 1,5) and for 65 BJ result is (every 5$ pays 1$ extra, if its not whole number, but
+it is 3 or 4 it will pay half. For example 3 pays 3,5. 9 pays 10,5 and so on)
+
+Game Home Screen will be Calculator Mode. With option to show Pracitce Mode.
+
+here are color palete
+
+1. The Classic Table Palette (Professional & Focused)This is the most traditional approach. It mimics the environment of a real pit to help dealers build situational memory.Primary (Background) #076324 (Deep Forest Green). This represents the classic felt table. Green is easy on the eyes for long study sessions and reduces eye strain.Secondary (SurfaceCards) #FFFFFF (Pure White). Use this for the flash cards or input areas to provide maximum contrast against the green.Accent (LuxuryCall to Action) #D4AF37 (Metallic Gold). Use this for Level Up buttons, high-score indicators, or Correct feedback.Neutral (UI Borders) #1A1A1A (Rich Black). Use this for headers or to separate different calculation sections.2. The Modern Night Palette (High Speed & Focus)If the app is meant for quick-fire training (e.g., memorizing roulette payouts), a dark theme is often more effective for concentration.Primary (Background) #121212 (Matte BlackDark Charcoal).Secondary (Buttons) #800000 (Deep Burgundy). This echoes the red found on cards and roulette wheels without being as distracting as a bright neon red.Accent (Interactive) #C0C0C0 (SilverPlatinum). Use for inactive buttons or secondary text to maintain a high-roller feel.Action (Success) #2ECC71 (Emerald Green). A bright, digital green to signify a correct calculation.3. Functional UX Colors (Feedback System)In a learning app, color should not just be decorative—it must provide instant feedback.FunctionRecommended ColorReasonCorrect AnswerEmerald Green (#2ECC71)Standard Go signal; reinforces positive behavior.Incorrect AnswerCinnabar Red (#E74C3C)High visibility; alerts the user of a calculation error immediately.
+
+Pracitce mode would show random bets, with minimum bet beeing 5$ maximum 500$ normal mode and hard mode 25$ - 2500$ - player could select if he is playing 32 table or 65
+If correct he would would be notified by light on number. Same for wrong. Once result is correct game would just go for next bet until user goes to calculator screen or exit game
+Bet would be random but common bets would come more often (round one in untis of bet 5,10,20) with ocesional random number like 22, 27, or simmilar.
+
+App will be expo react native app
